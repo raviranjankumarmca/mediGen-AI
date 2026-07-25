@@ -78,7 +78,7 @@ Go to: **http://127.0.0.1:5000**
 - **AI**: Rule-based medicine suggestion engine
 
 ## 📁 Project Structure
-
+```text
 mediGen-AI/
 ├─ __pycache__/
 │  └─ app.cpython-312.pyc
@@ -120,8 +120,7 @@ mediGen-AI/
 ├─ app.py
 ├─ README.md
 └─ requirements.txt
-
- 
+```
 
 online Hosting through Render
 https://medige-ai.onrender.com
